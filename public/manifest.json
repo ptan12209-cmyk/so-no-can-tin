@@ -1,0 +1,16 @@
+{
+  "name": "Sổ Nợ Căn Tin",
+  "short_name": "Sổ Nợ",
+  "description": "Quản lý công nợ căn tin quân đội",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAFAF8",
+  "theme_color": "#00A36C",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
